@@ -23,17 +23,17 @@ http {
   }
 
   map "${GATEWAY_API_KEYS}" $gateway_key_2 {
-    default "";
+    default "__unset_2__";
     "~^[^,]+,\\s*([^,]+)" $1;
   }
 
   map "${GATEWAY_API_KEYS}" $gateway_key_3 {
-    default "";
+    default "__unset_3__";
     "~^[^,]+,\\s*[^,]+,\\s*([^,]+)" $1;
   }
 
   map "${GATEWAY_API_KEYS}" $gateway_key_4 {
-    default "";
+    default "__unset_4__";
     "~^[^,]+,\\s*[^,]+,\\s*[^,]+,\\s*([^,]+)" $1;
   }
 
